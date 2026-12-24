@@ -2,7 +2,7 @@
 
 A 12-month financial model and 6-month forecast for a software startup in INR, built in **Google Sheets** (`12_startup_finance`) with revenue vs. expense tracking, burn rate, cash runway, margin trends, and scenario-ready assumptions[cite: 1, 3, 4, 6].
 
-![Startup Financial Dashboard](dashboard.png)
+![Startup Financial Dashboard](https://github.com/devanavya7-ai/startup-finance-dashboard/blob/main/dashboard.png.png)
 
 ## Business Question
 Can founders and investors immediately see revenue growth, gross margin, monthly burn, cash runway, and the effect of funding—and test how growth assumptions change the outlook?[cite: 1, 4, 5]
